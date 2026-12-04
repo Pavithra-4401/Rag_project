@@ -1,0 +1,6 @@
+
+pypdf
+chromadb
+ollama
+streamlit
+numpy
